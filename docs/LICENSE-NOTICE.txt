@@ -1,0 +1,15 @@
+MediaDock 1.0.0
+
+Acceptable use
+- Only download content you own, that is licensed for download (e.g. Creative Commons), or that you have the rights holder's permission to save.
+- YouTube, Instagram and Pinterest terms of service restrict downloading and automated access. You are responsible for complying with them and with copyright law in your country.
+- MediaDock does not bypass DRM, private accounts, paywalls or other access controls.
+
+Bundled third-party components (unmodified official builds)
+- yt-dlp (https://github.com/yt-dlp/yt-dlp) - The Unlicense (public domain)
+- FFmpeg 9.1 "essentials" build by gyan.dev (https://www.gyan.dev/ffmpeg/builds/) - GPLv3. Source: https://ffmpeg.org/download.html
+- Deno (https://deno.com) - MIT License
+- .NET 8 runtime, Microsoft.Data.Sqlite / SQLite - MIT / public domain
+License texts are in the "licenses" folder of the installation.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
